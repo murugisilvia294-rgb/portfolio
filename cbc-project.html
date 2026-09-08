@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CBC Transition Readiness Analysis | Sylvia Njagi</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">
+
+Sylvia Njagi
+
+</h2>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="#context">Context</a></li>
+
+<li><a href="#results">Results</a></li>
+
+<li><a href="#recommendations">Recommendations</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<p class="hero-title">
+
+EDUCATION ANALYTICS CASE STUDY
+
+</p>
+
+<h1>
+
+CBC Transition Readiness Analysis
+
+</h1>
+
+<p>
+
+An education analytics project evaluating county-level readiness for Kenya's Competency-Based Curriculum (CBC) by analysing infrastructure, teacher availability and learning resource distribution using Google Sheets, Power BI and Python.
+
+</p>
+
+<div class="buttons">
+
+<a href="index.html" class="btn">
+
+← Back to Portfolio
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/cbc-transition.png"
+
+alt="CBC Transition Dashboard"
+
+class="profile-photo">
+
+</div>
+
+</section>
+
+</header>
+
+<main>
+
+<section id="overview" class="section">
+
+<div class="section-heading">
+
+<h2>Executive Summary</h2>
+
+<p>
+
+Kenya's transition to the Competency-Based Curriculum requires infrastructure,
+
+teaching capacity and resources that vary widely by county, with no existing
+
+way to see where the gaps were. Building a county-level readiness score across
+
+infrastructure, teacher availability and learning outcomes revealed that
+
+ASAL (arid and semi-arid land) counties trail the rest of Kenya by roughly
+
+<strong>ten points</strong> in curriculum readiness — a concrete, quantified
+
+gap that gives county governments a defensible starting point for where to
+
+target intervention first.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="context" class="section">
+
+<div class="section-heading">
+
+<h2>Context</h2>
+
+<p>
+
+CBC transition readiness matters nationally, but county-level variation in that
+
+readiness had not previously been quantified in a way that let decision-makers
+
+compare regions directly. Kenya's counties differ substantially in infrastructure,
+
+staffing and resource access, and those differences shape how ready each county
+
+actually is for the curriculum rollout.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-heading">
+
+<h2>Challenge</h2>
+
+<p>
+
+County-level education data came with real comparability issues — inconsistent
+
+reporting, missing values, and no shared readiness indicator that could be
+
+compared apples-to-apples across all 47 counties. Without a standardised
+
+scoring approach, "readiness" remained a qualitative impression rather than
+
+something that could be measured and acted on.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-heading">
+
+<h2>Project Objectives</h2>
+
+</div>
+
+<div class="skills-grid">
+
+<span>Assess Infrastructure Readiness</span>
+
+<span>Evaluate Teacher Availability</span>
+
+<span>Analyse Learner-to-Teacher Ratios</span>
+
+<span>Identify County-Level Disparities</span>
+
+<span>Develop Readiness Framework</span>
+
+<span>Provide Evidence-Based Recommendations</span>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-heading">
+
+<h2>Strategic Approach</h2>
+
+</div>
+
+<div class="project-content">
+
+<p>
+
+<strong>Data Preparation</strong><br>
+
+Data collection, validation, cleaning and standardization, including handling missing values and transforming data for analysis.
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Exploratory Analysis</strong><br>
+
+Descriptive statistics and county-level comparisons of readiness indicators,
+
+weighted across infrastructure, staffing and resource distribution.
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Dashboard Development</strong><br>
+
+Interactive Power BI visualizations showing readiness indicators by county and comparative analysis dashboards.
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Statistical Analysis</strong><br>
+
+Correlation analysis, readiness scoring, and clustering of counties by teacher
+
+shortage and learning outcome, using Python in Google Colab — including a direct
+
+ASAL vs. non-ASAL comparison of readiness scores.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-heading">
+
+<h2>Technology Stack</h2>
+
+</div>
+
+<div class="skills-grid">
+
+<span>Google Sheets</span>
+
+<span>Power BI</span>
+
+<span>Python</span>
+
+<span>Google Colab</span>
+
+<span>Readiness Scoring</span>
+
+<span>Correlation Analysis</span>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-heading">
+
+<h2>Dashboard Preview</h2>
+
+<p>
+
+Interactive Power BI dashboards mapping CBC readiness, teacher shortages and digital access across Kenyan counties.
+
+</p>
+
+</div>
+
+<img src="project-assets/cbc/kenya-map.png"
+
+alt="CBC Readiness Kenya Map Dashboard">
+
+<br><br>
+
+<img src="project-assets/cbc/teacher-shortage-digital-access.png"
+
+alt="Teacher Shortage and Digital Access Dashboard">
+
+<br><br>
+
+<img src="project-assets/cbc/county-details.png"
+
+alt="County Detail Dashboard">
+
+</section>
+
+<section class="section">
+
+<div class="section-heading">
+
+<h2>Python Analysis Highlights</h2>
+
+<p>
+
+Statistical analysis and modelling outputs from the Google Colab notebooks behind the readiness scoring.
+
+</p>
+
+</div>
+
+<img src="project-assets/cbc/notebooks/correlation-matrix.png"
+
+alt="Correlation Matrix">
+
+<br><br>
+
+<img src="project-assets/cbc/notebooks/asal-boxplot.png"
+
+alt="ASAL vs Non-ASAL Readiness Score Distribution">
+
+<br><br>
+
+<img src="project-assets/cbc/notebooks/top-vs-bottom-counties.png"
+
+alt="Top 10 vs Bottom 10 Counties">
+
+</section>
+
+<section id="results" class="section">
+
+<div class="section-heading">
+
+<h2>Results &amp; Impact</h2>
+
+</div>
+
+<div class="project-content">
+
+<h3>The ASAL Readiness Gap</h3>
+
+<p>
+
+ASAL counties recorded a median readiness score roughly <strong>ten points lower</strong>
+
+than non-ASAL counties, confirming that geography and infrastructure access
+
+directly shape curriculum readiness, not just individual school management.
+
+</p>
+
+<br>
+
+<h3>County Disparities</h3>
+
+<p>
+
+Significant differences exist in CBC readiness even within non-ASAL counties, driven primarily by infrastructure and teacher availability.
+
+</p>
+
+<br>
+
+<h3>Teacher Shortages</h3>
+
+<p>
+
+Teacher shortages continue to affect implementation capacity, and correlate closely with lower learning outcomes.
+
+</p>
+
+<br>
+
+<h3>A Defensible Targeting Tool</h3>
+
+<p>
+
+The top-10 vs. bottom-10 county ranking gives education stakeholders a concrete, ranked starting point for where to prioritize infrastructure and staffing investment.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="recommendations" class="section">
+
+<div class="section-heading">
+
+<h2>Strategic Recommendations</h2>
+
+</div>
+
+<div class="project-content">
+
+<h3>1. Prioritize ASAL Infrastructure Investment</h3>
+
+<p>
+
+Prioritize infrastructure investments in ASAL and other low-readiness counties, using the readiness score to target resources where the gap is largest.
+
+</p>
+
+<br>
+
+<h3>2. Increase Teacher Recruitment</h3>
+
+<p>
+
+Increase teacher recruitment and deployment in underserved regions.
+
+</p>
+
+<br>
+
+<h3>3. Improve Resource Distribution</h3>
+
+<p>
+
+Improve distribution of CBC learning resources based on the county ranking.
+
+</p>
+
+<br>
+
+<h3>4. Establish Monitoring Systems</h3>
+
+<p>
+
+Establish continuous readiness monitoring systems so the readiness score can be tracked over time, not just as a one-off snapshot.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <h2>Project Resources</h2>
+
+        <p>
+
+            This case study demonstrates the application of Power BI,
+            Python and Google Sheets to evaluate CBC transition
+            readiness across Kenyan counties and support evidence-based
+            education planning.
+
+        </p>
+
+    </div>
+
+    <div class="buttons">
+
+        <a href="https://github.com/murugisilvia294-rgb/CBC-Transition-Readiness-Analysis-Kenya"
+           target="_blank"
+           class="btn">
+
+            View GitHub Repository
+
+        </a>
+
+        <a href="index.html"
+           class="btn-secondary">
+
+            ← Back to Portfolio
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-content">
+
+        <p>
+
+            © <span id="year"></span> Sylvia Njagi
+
+        </p>
+
+        <p>
+
+            Education Analytics Case Study
+
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
